@@ -1,9 +1,9 @@
 ### mrdefenxor
 
-Red Team operator, web penetration tester, network security practitioner, and software architect building zero-dependency utilities, local-first consoles, and OPSEC-hardened automation.
+Offensive systems architect & operator engineering adversarial tooling, web/network exploitation workflows, and OPSEC-hardened automation.
 
-- **Core disciplines:** Red Team operations, web application penetration testing, network security assessment, and software architecture.
-- **Tooling & engineering:** Modular CLI suites, reversible sanitization and vault workflows, runtime guards, and hardened local web consoles (Strict CSP, vanilla JS/HTML/CSS).
-- **Architecture standards:** Zero external runtime dependencies, fail-closed defaults, strict input/output boundaries, and reproducible integrity checks (`SHA256SUMS`).
-- **Stack & verification:** Python · Bash · HTML / CSS / Vanilla JS · Multi-version CI verification.
-- **Security & disclosures:** Issues and advisories follow each repository's security policy; never attach live targets, credentials, or raw engagement artifacts.
+- **Practice:** Red Team operations · Web & API exploitation · Network security assessments · Systems & software architecture
+- **Tooling architecture:** Zero-dependency CLI engines, reversible sanitization & vault pipelines, runtime guards, and local-first consoles (Strict CSP, vanilla JS/HTML/CSS)
+- **Trust & invariants:** Fail-closed defaults, explicit trust boundaries, symlink/permission hardening, and deterministic integrity verification (`SHA256SUMS`)
+- **Execution & CI:** POSIX/Linux/VPS-ready workflows · Multi-version automated test & static-analysis gates · Python · Bash · HTML / CSS / Vanilla JS
+- **OPSEC & disclosures:** Scope-bound advisories only; zero live targets, credentials, secrets, or raw engagement artifacts in issues or commits
