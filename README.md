@@ -16,6 +16,10 @@
 ![Security](https://img.shields.io/badge/WEB_UI-STRICT_CSP-6366f1?style=flat-square&labelColor=0b0f14)
 ![Verification](https://img.shields.io/badge/CI-213_AUTOMATED_CHECKS-00ff9d?style=flat-square&labelColor=0b0f14)
 
+<p align="center">
+  <img src="./ai-log-sanitizer-coming-soon.gif" alt="AI Log Sanitizer v1.0.0 — Coming Soon Teaser" width="100%" />
+</p>
+
 > Zero-dependency offensive web pentest, Bug Bounty, and Red Team log sanitizer — mask sensitive engagement artifacts before sending them to AI/LLMs, then decode responses losslessly with pre-execution prompt-injection defense.
 
 - 🛡️ **Reversible masking engine:** `WEB` / `INTERNAL` / `STRICT` OPSEC profiles · `--slim` noise trimmer · `--diff` mode · lossless `.map` round-trip decoding
